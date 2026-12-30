@@ -1,4 +1,3 @@
-# labid
 ## このレポジトリについて
 ### ディレクトリの構成
 ```
@@ -134,8 +133,6 @@ $ next dev -p 8080
 ```
 
 ブラウザで http://localhost:8080 にアクセスすると、Labidのフロントエンド画面が表示されます。
-
-![フロントエンド画面](./doc/onboarding/images/frontend_running.png)
 
 #### 3. Git Hooksの設定
 
