@@ -76,8 +76,6 @@ $ docker compose build  # 初回のみ必要
 $ docker compose up -d  # バックグラウンドで実行
 ```
 
-![バックエンドコンテナ起動](./doc/onboarding/images/frontend_running.png)
-
 #### 3. コンテナの状態確認
 
 コンテナが正常に起動しているか確認します。
